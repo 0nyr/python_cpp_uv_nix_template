@@ -4,7 +4,18 @@ version = "0.1.0"
 description = "A basic example package for uv and NixOS"
 authors = [ ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pybind11>=2.10.0",
+]
 
-[project.scripts]
-example-package = "example_package.__main__:main"
+[build-system]
+requires = [
+    "pybind11>=2.10.0",
+    "setuptools>=45",
+    "wheel",
+]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["example_package"]
+package-dir = {"" = "src/python"}

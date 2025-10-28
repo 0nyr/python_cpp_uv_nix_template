@@ -22,10 +22,15 @@
             packages = [
               pkgs.python3
               pkgs.uv
+              pkgs.cmake
+              pkgs.pkg-config
+              pkgs.python3Packages.pybind11
+              pkgs.gcc
             ];
 
             shellHook = ''
               unset PYTHONPATH
+              export CMAKE_PREFIX_PATH="${pkgs.python3Packages.pybind11}/share/cmake/pybind11:$CMAKE_PREFIX_PATH"
               uv sync # Ensure uv environment exists and has the right packages
               source .venv/bin/activate
             '';
