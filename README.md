@@ -58,7 +58,7 @@ Note that `uv` automatically install the current project package in "editable" m
 ### 2. Build the C++ Extension
 
 ```bash
-./build.sh
+bash build.sh
 ```
 
 This will:

@@ -6,7 +6,7 @@ def main():
     
     # Try to use C++ functions
     try:
-        from . import hello_world, fast_pow, fast_pow_float, fast_pow_long
+        from example_package.nyr_cpp import hello_world, fast_pow, fast_pow_float, fast_pow_long
         
         print("\n--- Testing C++ functions from Python ---")
         
@@ -30,7 +30,7 @@ def main():
         print("--- C++ functions tested successfully! ---")
         
     except ImportError as e:
-        print(f"C++ module not available: {e}")
+        print(f"Error: C++ module not available: {e}")
         print("Please build the C++ extension first using CMake.")
 
 
