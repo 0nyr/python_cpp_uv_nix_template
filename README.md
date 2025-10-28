@@ -53,6 +53,8 @@ This will:
 - Set up the Python virtual environment with uv
 - Configure CMake paths
 
+Note that `uv` automatically install the current project package in "editable" mode. Changes to the source code are immediately reflected without reinstalling.
+
 ### 2. Build the C++ Extension
 
 ```bash
